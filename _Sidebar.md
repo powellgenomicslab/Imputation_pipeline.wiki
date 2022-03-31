@@ -1,5 +1,3 @@
-<img src="https://user-images.githubusercontent.com/44268007/89252548-35b96f80-d659-11ea-97e9-4b4176df5f08.png"/>
-
 ### [Home](https://github.com/sc-eQTLgen-consortium/WG1-pipeline-QC/wiki)
 
 ### [**1 - SNP Genotype Imputation**](https://github.com/powellgenomicslab/Imputation_pipeline/wiki/1---SNP-Genotype-Imputation)
